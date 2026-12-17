@@ -4,111 +4,88 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — MadeWithLove</title>
-  <style>
-    :root {
-      --bg: #FAF8F5;
-      --surface: #FFFFFF;
-      --pill: #ECE8E0;
-      --border: #E2DCD3;
-      --ink: #181614;
-      --muted: #625C54;
-      --primary: #B54B2B;
-      --sage: #3F6A4F;
-      --sage-soft: #E4EFE7;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.65;
-    }
-    .wrap { max-width: 820px; margin: 0 auto; padding: 36px 20px 64px; }
-    .nav { margin-bottom: 20px; font-size: 0.95rem; }
-    .nav a { color: var(--primary); text-decoration: none; font-weight: 600; margin-right: 16px; }
-    .badge {
-      display: inline-block;
-      background: var(--sage-soft);
-      color: var(--sage);
-      font-weight: 700;
-      font-size: 12px;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      padding: 5px 12px;
-      border-radius: 999px;
-    }
-    h1 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(1.9rem, 4.5vw, 2.5rem);
-      margin: 12px 0 6px;
-    }
-    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 26px; }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 22px 24px;
-      margin-bottom: 16px;
-    }
-    h2 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.2rem;
-      margin: 0 0 10px;
-    }
-    ul { margin: 8px 0 0 20px; padding: 0; }
-    li { margin-bottom: 6px; }
-    a { color: var(--primary); }
-    code {
-      background: var(--pill);
-      padding: 2px 6px;
-      border-radius: 6px;
-      font-size: 0.9em;
-    }
-  </style>
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <main class="wrap">
-    <nav class="nav">
-      <a href="./index.html">&larr; MadeWithLove Home</a>
-      <a href="./privacy-de.html">Deutsch (DE)</a>
-      <a href="./delete-account.html">Account &amp; Data Deletion</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">
+        <img src="./icon.png" alt="MadeWithLove icon" />
+        <span class="brand-name">MadeWithLove</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-pill" href="./index.html">Overview</a>
+        <a class="nav-pill active" href="./privacy.html">Privacy</a>
+        <a class="nav-pill" href="./privacy-de.html">Datenschutz</a>
+        <a class="nav-pill" href="./delete-account.html">Delete Account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="doc-header">
+      <div class="doc-top-row">
+        <span class="eyebrow">Privacy Policy</span>
+        <div class="lang-switch" aria-label="Language switch">
+          <a class="active" href="./privacy.html">EN</a>
+          <a href="./privacy-de.html">DE</a>
+        </div>
+      </div>
+      <h1>MadeWithLove Privacy Policy</h1>
+      <p class="doc-meta">
+        Effective Date: December 17, 2026 &middot; Developer: <strong>SneakyZippy</strong> &middot; Package: <code>com.sneakyzippy.madewithlove</code>
+      </p>
+      <div class="callout">
+        <p class="callout-title">At a Glance</p>
+        <ul>
+          <li><strong>No account required:</strong> Recipes, notes, photos, and timers work 100% offline on your device.</li>
+          <li><strong>No ads, no tracking, no data selling:</strong> Zero third-party advertising or analytics SDKs.</li>
+          <li><strong>Optional cloud features:</strong> Friends/Shared Lists (Supabase), Google Drive Backup (<code>drive.appdata</code>), and user-key Gemini AI only run when you explicitly opt in.</li>
+          <li><strong>Instant deletion:</strong> Delete your cloud account anytime in-app or via our <a href="./delete-account.html">Account Deletion page</a>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <nav class="toc" aria-label="Table of contents">
+      <a href="#overview">1. Overview</a>
+      <a href="#local">2. Local Storage</a>
+      <a href="#cloud">3. Cloud &amp; Social</a>
+      <a href="#drive">4. Google Drive Backup</a>
+      <a href="#ai">5. AI Recipe Import</a>
+      <a href="#permissions">6. Permissions</a>
+      <a href="#children">7. Children</a>
+      <a href="#rights">8. Rights &amp; Contact</a>
     </nav>
 
-    <span class="badge">Privacy Policy</span>
-    <h1>MadeWithLove Privacy Policy</h1>
-    <p class="meta">
-      Effective Date: December 17, 2026 &middot; Developer: SneakyZippy &middot; Package: <code>com.sneakyzippy.madewithlove</code>
-    </p>
-
-    <section class="card">
-      <h2>1. Overview &amp; Offline-First Principle</h2>
+    <section class="doc-section" id="overview">
+      <h2><span class="sec-num">01</span> Overview &amp; Offline-First Principle</h2>
       <p>
         MadeWithLove is an offline-first, ad-free kitchen and recipe application. You can create, store, scale, and cook recipes completely offline without creating an account. We do not display ads, do not use third-party advertising SDKs, do not track you across apps or websites, and do not sell your personal data.
       </p>
     </section>
 
-    <section class="card">
-      <h2>2. Local On-Device Storage</h2>
+    <section class="doc-section" id="local">
+      <h2><span class="sec-num">02</span> Local On-Device Storage</h2>
       <p>
         By default, your recipes, ingredients, cooking steps, ratings, cooking notes, photos, household allergen preferences, and app settings are stored locally on your device in a private SQLite (Room) database. Unless you explicitly enable an optional cloud feature below, this data never leaves your device.
       </p>
     </section>
 
-    <section class="card">
-      <h2>3. Optional Cloud Account, Friends &amp; Shared Grocery Lists (Supabase)</h2>
+    <section class="doc-section" id="cloud">
+      <h2><span class="sec-num">03</span> Optional Cloud Account, Friends &amp; Shared Lists (Supabase)</h2>
       <p>
         If you choose to sign in on the <strong>Friends</strong> or <strong>Groceries</strong> tab (using Email/Password or Google Sign-In via Android Credential Manager), MadeWithLove uses <strong>Supabase</strong> (hosted PostgreSQL, Auth, and Realtime) to power social features:
       </p>
       <ul>
         <li><strong>Data stored:</strong> Your account email address, chosen <code>@handle</code>, display name, generated friend code, friend connections/block states, shared grocery list items, direct or group chat messages (text, shared recipe cards, list invites), and any abuse/safety reports you submit.</li>
         <li><strong>Security:</strong> All traffic is encrypted in transit via HTTPS/TLS. Database access is governed by strict Row-Level Security (RLS) so only authorized participants can view shared lists or conversations.</li>
-        <li><strong>Automatic Server Pruning:</strong> To minimize server retention, chat messages are automatically pruned from the Supabase relay after <strong>7 days</strong> or beyond the latest <strong>100 messages per conversation</strong> (while your local on-device archive remains available to you). Soft-deleted grocery tombstones are purged after <strong>30 days</strong>, and stale pending friend requests after <strong>60 days</strong>.</li>
+        <li><strong>Automatic Server Pruning:</strong> Chat messages are automatically pruned from the Supabase relay after <strong>7 days</strong> or beyond the latest <strong>100 messages per conversation</strong> (while your local on-device archive remains available to you). Soft-deleted grocery tombstones are purged after <strong>30 days</strong>, and stale pending friend requests after <strong>60 days</strong>.</li>
       </ul>
     </section>
 
-    <section class="card">
-      <h2>4. Optional Google Drive Backup</h2>
+    <section class="doc-section" id="drive">
+      <h2><span class="sec-num">04</span> Optional Google Drive Backup</h2>
       <p>
         If you enable Google Drive Backup in Settings or the Share/Backup tab, MadeWithLove requests only the narrow, app-scoped <code>https://www.googleapis.com/auth/drive.appdata</code> permission.
       </p>
@@ -119,8 +96,8 @@
       </ul>
     </section>
 
-    <section class="card">
-      <h2>5. Optional AI Recipe Import (Google Gemini API &amp; On-Device ML Kit)</h2>
+    <section class="doc-section" id="ai">
+      <h2><span class="sec-num">05</span> Optional AI Recipe Import (Gemini API &amp; On-Device ML Kit)</h2>
       <ul>
         <li><strong>User-Supplied Gemini API Key:</strong> When you configure your own Google AI Studio Gemini API key in Settings and explicitly confirm an AI import, the recipe text, optional URL, or selected recipe photos are sent directly from your device to Google's Gemini API (<code>generativelanguage.googleapis.com</code>) to structure the recipe. Your API key is stored locally on your device. Requests to Google are governed by Google's API Terms of Service and Privacy Policy.</li>
         <li><strong>Recipe Link Preview Image:</strong> When you attach a recipe URL, the app may perform a lightweight HTTP <code>&lt;head&gt;</code> metadata fetch (capped at 64 KB) solely to retrieve the recipe's Open Graph preview image (<code>og:image</code>).</li>
@@ -128,27 +105,32 @@
       </ul>
     </section>
 
-    <section class="card">
-      <h2>6. Android Permissions Used</h2>
-      <ul>
-        <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used only when you use optional cloud sync, Google Drive Backup, link image lookup, or Gemini AI import.</li>
-        <li><strong>Keep Screen Awake (<code>WAKE_LOCK</code>):</strong> Keeps your screen on during hands-free Cook Mode when enabled.</li>
-        <li><strong>Vibration (<code>VIBRATE</code>):</strong> Provides tactile timer alerts and optional kitchen haptics.</li>
-        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Displays cooking timers and optional post-cooking rating reminders.</li>
-        <li><strong>Boot Completed (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Reschedules pending cooking reminders after a device restart.</li>
-        <li><strong>Foreground Service (<code>FOREGROUND_SERVICE</code> via AndroidX WorkManager):</strong> Supports reliable background execution when scheduled Google Drive backups run.</li>
-      </ul>
+    <section class="doc-section" id="permissions">
+      <h2><span class="sec-num">06</span> Android Permissions Used</h2>
+      <table class="perm-table">
+        <thead>
+          <tr><th>Permission</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code></td><td>Used only for optional cloud sync, Google Drive Backup, link image lookup, or Gemini AI import.</td></tr>
+          <tr><td><code>WAKE_LOCK</code></td><td>Keeps your screen awake during hands-free Cook Mode when enabled.</td></tr>
+          <tr><td><code>VIBRATE</code></td><td>Provides timer alerts and optional kitchen haptics.</td></tr>
+          <tr><td><code>POST_NOTIFICATIONS</code></td><td>Displays cooking timers and optional post-cooking rating reminders.</td></tr>
+          <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Reschedules pending cooking reminders after a device restart.</td></tr>
+          <tr><td><code>FOREGROUND_SERVICE</code></td><td>Used by AndroidX WorkManager for reliable background Google Drive backups.</td></tr>
+        </tbody>
+      </table>
     </section>
 
-    <section class="card">
-      <h2>7. Children's Privacy</h2>
+    <section class="doc-section" id="children">
+      <h2><span class="sec-num">07</span> Children's Privacy</h2>
       <p>
         MadeWithLove is not directed to children under the age of 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided personal data through an optional cloud account, please contact us so we can delete it promptly.
       </p>
     </section>
 
-    <section class="card">
-      <h2>8. Data Retention, Deletion &amp; Contact</h2>
+    <section class="doc-section" id="rights">
+      <h2><span class="sec-num">08</span> Data Retention, Deletion &amp; Contact</h2>
       <p>
         You can delete your cloud account and all associated server data at any time directly inside the app or by following the instructions on our <a href="./delete-account.html">Account &amp; Data Deletion page</a>.
       </p>
@@ -158,5 +140,17 @@
       </p>
     </section>
   </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 SneakyZippy &middot; <code>com.sneakyzippy.madewithlove</code></span>
+      <div class="footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./privacy-de.html">Datenschutz (DE)</a>
+        <a href="./delete-account.html">Account Deletion</a>
+        <a href="mailto:sneakyzippy.dev@gmail.com">sneakyzippy.dev@gmail.com</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
