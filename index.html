@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MadeWithLove — Recipe Manager &amp; Kitchen Utility</title>
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --pill: #ECE8E0;
+      --border: #E2DCD3;
+      --ink: #181614;
+      --muted: #625C54;
+      --primary: #B54B2B;
+      --primary-soft: #F8EAE4;
+      --sage: #3F6A4F;
+      --sage-soft: #E4EFE7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 40px 20px 64px; }
+    .badge {
+      display: inline-block;
+      background: var(--sage-soft);
+      color: var(--sage);
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      margin: 14px 0 10px;
+      line-height: 1.15;
+    }
+    .subtitle { color: var(--muted); font-size: 1.1rem; margin: 0 0 28px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    .card h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      margin: 0 0 10px;
+      font-size: 1.25rem;
+    }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    a.btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 11px 18px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+    a.btn.secondary {
+      background: var(--pill);
+      color: var(--ink);
+    }
+    ul { margin: 8px 0 0 20px; padding: 0; }
+    li { margin-bottom: 6px; }
+    footer { margin-top: 32px; color: var(--muted); font-size: 0.9rem; }
+    footer a { color: var(--primary); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">Offline-First · Ad-Free</span>
+    <h1>MadeWithLove</h1>
+    <p class="subtitle">
+      Offline-first recipe manager, hands-free Cook Mode, smart grocery lists, and private recipe sharing.
+    </p>
+
+    <section class="card">
+      <h2>Legal &amp; Account Resources</h2>
+      <p>
+        MadeWithLove is built by <strong>SneakyZippy</strong> (<code>com.sneakyzippy.madewithlove</code>) to keep your recipes private on your device, with optional cloud backup, optional AI import, and optional friends &amp; shared grocery lists.
+      </p>
+      <div class="links">
+        <a class="btn" href="./privacy.html">Privacy Policy (EN)</a>
+        <a class="btn" href="./privacy-de.html">Datenschutzerklärung (DE)</a>
+        <a class="btn secondary" href="./delete-account.html">Account &amp; Data Deletion</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Core Capabilities</h2>
+      <ul>
+        <li><strong>Local-First Recipe Vault:</strong> Store recipes, photos, ratings, and cooking notes directly on your device in SQLite.</li>
+        <li><strong>Hands-Free Cook Mode:</strong> High-contrast step view, screen wake-lock, timers, and optional proximity-sensor wave navigation.</li>
+        <li><strong>Appliance-Aware Steps:</strong> Native parameter cards for Thermomix, Airfryer, and Pressure Cooker workflows.</li>
+        <li><strong>Smart Groceries &amp; Shared Lists:</strong> Automatic aisle grouping and optional real-time shared shopping lists.</li>
+      </ul>
+    </section>
+
+    <footer>
+      Developer Contact: <a href="mailto:sneakyzippy.dev@gmail.com">sneakyzippy.dev@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
